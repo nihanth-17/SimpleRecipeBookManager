@@ -1,0 +1,5 @@
+=== RECIPE COLLECTION REPORT ===
+Total recipes: 1
+Vegetarian: 0
+Nonvegetarian: 1
+Favourite recipes: 1

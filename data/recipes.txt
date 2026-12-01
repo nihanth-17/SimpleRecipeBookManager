@@ -1,0 +1,1 @@
+1|NONVEG|chicken biryani|chicken|biryani|masala|be careful about masala|true
